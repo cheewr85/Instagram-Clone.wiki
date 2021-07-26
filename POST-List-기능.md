@@ -72,7 +72,7 @@ class Post(
 ): Serializable
 ```
 
-## OutstagramPostListActivity.kt
+## OutStagramPostListActivity.kt
 - 이제 RecyclerView를 연결해준 메인 파일에서 Adatper를 만들어 구현하고 ArrayList로 위에서 만든 POST 클래스 객체를 활용하여 데이터를 받아서 연결해서 보여줌
 - RecyclerView.Adapter를 상속받고 Adapter에서 inner class로 ViewHolder를 선언하고 itemView를 지정할 ViewHolder를 만듬, 그리고 이것을 generic 타입으로 만듬
 - 그리고 데이터를 보여줄 View들을 각각 초기화하고 Adapter 사용을 위한 메소드를 오버라이딩함
